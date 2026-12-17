@@ -12,17 +12,6 @@ This project uses deep learning to analyze retinal fundus images and estimate di
 
 ---
 
-## Project Objectives
-
-1. Develop an AI-based system for analyzing retinal fundus images.
-2. Classify diabetic retinopathy into five ordered severity grades.
-3. Provide visual explanations of model predictions using Grad-CAM.
-4. Make retinal image screening and case tracking accessible through an integrated web application.
-5. Support clinician review by keeping model predictions separate from clinician assessments.
-6. Generate structured PDF reports containing screening results and visualizations.
-
----
-
 ## Key Features
 
 ### A. AI-Powered Retinal Image Analysis
