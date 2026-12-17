@@ -1,0 +1,115 @@
+{
+  "source_manifest": "ml\\manifests\\aptos_512.csv",
+  "source_manifest_sha256": "d6ab66d6e599264308b7d463bab847b73ce550cbf31528635b8f1f4b7205b152",
+  "seed": 42,
+  "grouping": "group_id (structural perceptual hash)",
+  "counts": {
+    "total": 3662,
+    "train": 2561,
+    "train_pct": 69.93,
+    "val": 551,
+    "val_pct": 15.05,
+    "test_locked": 550,
+    "test_pct": 15.02
+  },
+  "class_distribution": {
+    "train": {
+      "None": {
+        "grade": 0,
+        "count": 1263,
+        "percentage": 49.32
+      },
+      "Mild": {
+        "grade": 1,
+        "count": 256,
+        "percentage": 10.0
+      },
+      "Moderate": {
+        "grade": 2,
+        "count": 699,
+        "percentage": 27.29
+      },
+      "Severe": {
+        "grade": 3,
+        "count": 135,
+        "percentage": 5.27
+      },
+      "Proliferative": {
+        "grade": 4,
+        "count": 208,
+        "percentage": 8.12
+      }
+    },
+    "val": {
+      "None": {
+        "grade": 0,
+        "count": 270,
+        "percentage": 49.0
+      },
+      "Mild": {
+        "grade": 1,
+        "count": 57,
+        "percentage": 10.34
+      },
+      "Moderate": {
+        "grade": 2,
+        "count": 150,
+        "percentage": 27.22
+      },
+      "Severe": {
+        "grade": 3,
+        "count": 29,
+        "percentage": 5.26
+      },
+      "Proliferative": {
+        "grade": 4,
+        "count": 45,
+        "percentage": 8.17
+      }
+    },
+    "test_locked": {
+      "None": {
+        "grade": 0,
+        "count": 272,
+        "percentage": 49.45
+      },
+      "Mild": {
+        "grade": 1,
+        "count": 57,
+        "percentage": 10.36
+      },
+      "Moderate": {
+        "grade": 2,
+        "count": 150,
+        "percentage": 27.27
+      },
+      "Severe": {
+        "grade": 3,
+        "count": 29,
+        "percentage": 5.27
+      },
+      "Proliferative": {
+        "grade": 4,
+        "count": 42,
+        "percentage": 7.64
+      }
+    }
+  },
+  "recommended_train_class_weights": {
+    "None": 0.2158,
+    "Mild": 1.0647,
+    "Moderate": 0.3899,
+    "Severe": 2.0191,
+    "Proliferative": 1.3104
+  },
+  "leakage_checks": {
+    "disjoint_image_ids": true,
+    "disjoint_group_ids": true,
+    "test_locked_for_final_eval_only": true
+  },
+  "outputs": {
+    "train_csv": "ml\\manifests\\effnet_b3_train.csv",
+    "val_csv": "ml\\manifests\\effnet_b3_val.csv",
+    "test_csv": "ml\\manifests\\effnet_b3_test.csv"
+  }
+}

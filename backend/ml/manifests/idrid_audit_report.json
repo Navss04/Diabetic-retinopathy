@@ -1,0 +1,65 @@
+{
+  "summary": {
+    "total_records": 413,
+    "eligible_independent_external": 413,
+    "eligible_reproduction_only_upstream_exposed": 0,
+    "missing_images_count": 0,
+    "corrupted_images_count": 0,
+    "duplicate_sha256_groups_count": 5
+  },
+  "class_distribution": {
+    "idrid_grading_train": {
+      "None": {
+        "grade": 0,
+        "count": 134,
+        "percentage": 32.45
+      },
+      "Mild": {
+        "grade": 1,
+        "count": 20,
+        "percentage": 4.84
+      },
+      "Moderate": {
+        "grade": 2,
+        "count": 136,
+        "percentage": 32.93
+      },
+      "Severe": {
+        "grade": 3,
+        "count": 74,
+        "percentage": 17.92
+      },
+      "Proliferative": {
+        "grade": 4,
+        "count": 49,
+        "percentage": 11.86
+      }
+    }
+  },
+  "quality_issues": {
+    "missing_images": [],
+    "corrupted_images": [],
+    "duplicate_sha256": {
+      "7c8af82fac4906b51dbe2d827e050b8b29a18cac21f569d2ac16af1cd65c9baf": [
+        "IDRiD_021",
+        "IDRiD_391"
+      ],
+      "350754e96bf6b9540264c1b53088dc1f5826edb2a9d3d3221acf9ef5afd76a13": [
+        "IDRiD_028",
+        "IDRiD_327"
+      ],
+      "fe4f412a179adf78bd9a367d1702878d45302db3f7706c4bf7efc834a312e91c": [
+        "IDRiD_045",
+        "IDRiD_333"
+      ],
+      "a05e538dcf8554a99cdbc72a2ae4dedc196d87c73d9278869e644b4163af8f4d": [
+        "IDRiD_073",
+        "IDRiD_375"
+      ],
+      "314e41f14e9d2966eff50a085d02c7acf2a1439702358b5849f3db4657f8381b": [
+        "IDRiD_079",
+        "IDRiD_279"
+      ]
+    }
+  }
+}

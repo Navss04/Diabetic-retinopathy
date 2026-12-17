@@ -1,0 +1,113 @@
+{
+  "source_manifest": "ml\\manifests\\aptos_512.csv",
+  "source_manifest_sha256": "d6ab66d6e599264308b7d463bab847b73ce550cbf31528635b8f1f4b7205b152",
+  "algorithm": "StratifiedGroupKFold",
+  "parameters": {
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42,
+    "fold": 0,
+    "grouping_column": "group_id (structural perceptual hash)"
+  },
+  "counts": {
+    "total_images": 3662,
+    "unique_groups": 3523,
+    "train_images": 2929,
+    "validation_images": 733,
+    "steps_per_epoch_batch4": 733,
+    "checkpoint_global_step_20epochs": 14660
+  },
+  "class_distribution": {
+    "full": {
+      "None": {
+        "grade": 0,
+        "count": 1805,
+        "percentage": 49.29
+      },
+      "Mild": {
+        "grade": 1,
+        "count": 370,
+        "percentage": 10.1
+      },
+      "Moderate": {
+        "grade": 2,
+        "count": 999,
+        "percentage": 27.28
+      },
+      "Severe": {
+        "grade": 3,
+        "count": 193,
+        "percentage": 5.27
+      },
+      "Proliferative": {
+        "grade": 4,
+        "count": 295,
+        "percentage": 8.06
+      }
+    },
+    "train": {
+      "None": {
+        "grade": 0,
+        "count": 1444,
+        "percentage": 49.3
+      },
+      "Mild": {
+        "grade": 1,
+        "count": 296,
+        "percentage": 10.11
+      },
+      "Moderate": {
+        "grade": 2,
+        "count": 799,
+        "percentage": 27.28
+      },
+      "Severe": {
+        "grade": 3,
+        "count": 154,
+        "percentage": 5.26
+      },
+      "Proliferative": {
+        "grade": 4,
+        "count": 236,
+        "percentage": 8.06
+      }
+    },
+    "validation": {
+      "None": {
+        "grade": 0,
+        "count": 361,
+        "percentage": 49.25
+      },
+      "Mild": {
+        "grade": 1,
+        "count": 74,
+        "percentage": 10.1
+      },
+      "Moderate": {
+        "grade": 2,
+        "count": 200,
+        "percentage": 27.29
+      },
+      "Severe": {
+        "grade": 3,
+        "count": 39,
+        "percentage": 5.32
+      },
+      "Proliferative": {
+        "grade": 4,
+        "count": 59,
+        "percentage": 8.05
+      }
+    }
+  },
+  "verification": {
+    "disjoint_image_ids": true,
+    "disjoint_group_ids": true,
+    "matches_checkpoint_14640_steps": false,
+    "caveat": "Reconstructed deterministically from aptos_512.csv using upstream StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42). Exact bit-for-bit fold equivalence across different scikit-learn versions cannot be 100% guaranteed without the original split CSV, and fold0 validation was used for early stopping / model selection."
+  },
+  "outputs": {
+    "fold0_train_ids_csv": "ml\\manifests\\fold0_train_ids.csv",
+    "fold0_validation_ids_csv": "ml\\manifests\\fold0_validation_ids.csv"
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "image_id": "IDRiD_118",
+    "ground_truth_grade": 0,
+    "predicted_grade": "None",
+    "regression_score": 0.0336,
+    "correct": true,
+    "gradcam_storage_key": "gradcam/c84f02b5-e030-4bb4-9d57-a7fbb45dbb78.png"
+  },
+  {
+    "image_id": "IDRiD_003",
+    "ground_truth_grade": 2,
+    "predicted_grade": "Moderate",
+    "regression_score": 1.7622,
+    "correct": true,
+    "gradcam_storage_key": "gradcam/16323f35-eebf-4c5c-9bff-592845bb78ca.png"
+  },
+  {
+    "image_id": "IDRiD_005",
+    "ground_truth_grade": 4,
+    "predicted_grade": "Proliferative",
+    "regression_score": 3.665,
+    "correct": true,
+    "gradcam_storage_key": "gradcam/33862bd9-27f0-4e76-8008-f487366f5afb.png"
+  },
+  {
+    "image_id": "IDRiD_070",
+    "ground_truth_grade": 4,
+    "predicted_grade": "None",
+    "regression_score": 0.3487,
+    "correct": false,
+    "gradcam_storage_key": "gradcam/44c7603d-a09c-4378-919b-13175f6107eb.png"
+  },
+  {
+    "image_id": "IDRiD_146",
+    "ground_truth_grade": 0,
+    "predicted_grade": "Severe",
+    "regression_score": 3.4315,
+    "correct": false,
+    "gradcam_storage_key": "gradcam/694e9cc1-a4d8-44f5-920b-0e2bdde94bc2.png"
+  },
+  {
+    "image_id": "IDRiD_145",
+    "ground_truth_grade": 0,
+    "predicted_grade": "Severe",
+    "regression_score": 2.8771,
+    "correct": false,
+    "gradcam_storage_key": "gradcam/4cc6305a-7044-4a84-9b48-64d6558e0ef3.png"
+  }
+]

@@ -1,0 +1,122 @@
+{
+  "cohort": "idrid_dedup_406",
+  "n_images": 406,
+  "accuracy": 0.6108,
+  "accuracy_95_ci": [
+    0.5626,
+    0.657
+  ],
+  "macro_precision": 0.5452,
+  "macro_recall": 0.5296,
+  "macro_f1": 0.5187,
+  "weighted_f1": 0.6269,
+  "quadratic_weighted_kappa": 0.836,
+  "qwk_95_ci": [
+    0.7936,
+    0.8705
+  ],
+  "referable_dr": {
+    "definition": "Grades >= 2 positive; Grades 0, 1 negative; threshold = 1.5",
+    "positive_count": 254,
+    "negative_count": 152,
+    "tp": 212,
+    "fn": 42,
+    "fp": 5,
+    "tn": 147,
+    "sensitivity": 0.8346,
+    "sensitivity_95_ci": [
+      0.784,
+      0.8753
+    ],
+    "specificity": 0.9671,
+    "specificity_95_ci": [
+      0.9253,
+      0.9859
+    ],
+    "roc_auc": 0.9682,
+    "roc_auc_95_ci": [
+      0.9464,
+      0.985
+    ]
+  },
+  "per_class": {
+    "None": {
+      "grade": 0,
+      "support": 134,
+      "precision": 0.8561,
+      "recall": 0.8433,
+      "f1": 0.8496
+    },
+    "Mild": {
+      "grade": 1,
+      "support": 18,
+      "precision": 0.1228,
+      "recall": 0.3889,
+      "f1": 0.1867
+    },
+    "Moderate": {
+      "grade": 2,
+      "support": 133,
+      "precision": 0.64,
+      "recall": 0.6015,
+      "f1": 0.6202
+    },
+    "Severe": {
+      "grade": 3,
+      "support": 73,
+      "precision": 0.4407,
+      "recall": 0.3562,
+      "f1": 0.3939
+    },
+    "Proliferative": {
+      "grade": 4,
+      "support": 48,
+      "precision": 0.6667,
+      "recall": 0.4583,
+      "f1": 0.5432
+    }
+  },
+  "confusion_matrix": [
+    [
+      113,
+      17,
+      2,
+      2,
+      0
+    ],
+    [
+      10,
+      7,
+      1,
+      0,
+      0
+    ],
+    [
+      8,
+      32,
+      80,
+      13,
+      0
+    ],
+    [
+      0,
+      1,
+      35,
+      26,
+      11
+    ],
+    [
+      1,
+      0,
+      7,
+      18,
+      22
+    ]
+  ],
+  "latency_ms": {
+    "mean": 2406.59,
+    "median": 2215.5,
+    "min": 2011,
+    "max": 4115
+  }
+}

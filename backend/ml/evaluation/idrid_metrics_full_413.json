@@ -1,0 +1,276 @@
+{
+  "cohort": "idrid_full_413",
+  "n_images": 413,
+  "accuracy": 0.6102,
+  "accuracy_95_ci": [
+    0.5623,
+    0.656
+  ],
+  "macro_precision": 0.5483,
+  "macro_recall": 0.532,
+  "macro_f1": 0.522,
+  "weighted_f1": 0.6254,
+  "quadratic_weighted_kappa": 0.8356,
+  "qwk_95_ci": [
+    0.798,
+    0.8693
+  ],
+  "referable_dr": {
+    "definition": "Grades >= 2 positive; Grades 0, 1 negative; threshold = 1.5",
+    "positive_count": 259,
+    "negative_count": 154,
+    "tp": 216,
+    "fn": 43,
+    "fp": 6,
+    "tn": 148,
+    "sensitivity": 0.834,
+    "sensitivity_95_ci": [
+      0.7838,
+      0.8743
+    ],
+    "specificity": 0.961,
+    "specificity_95_ci": [
+      0.9176,
+      0.982
+    ],
+    "roc_auc": 0.9664,
+    "roc_auc_95_ci": [
+      0.9459,
+      0.9831
+    ]
+  },
+  "per_class": {
+    "None": {
+      "grade": 0,
+      "support": 134,
+      "precision": 0.8561,
+      "recall": 0.8433,
+      "f1": 0.8496
+    },
+    "Mild": {
+      "grade": 1,
+      "support": 20,
+      "precision": 0.1356,
+      "recall": 0.4,
+      "f1": 0.2025
+    },
+    "Moderate": {
+      "grade": 2,
+      "support": 136,
+      "precision": 0.6406,
+      "recall": 0.6029,
+      "f1": 0.6212
+    },
+    "Severe": {
+      "grade": 3,
+      "support": 74,
+      "precision": 0.4426,
+      "recall": 0.3649,
+      "f1": 0.4
+    },
+    "Proliferative": {
+      "grade": 4,
+      "support": 49,
+      "precision": 0.6667,
+      "recall": 0.449,
+      "f1": 0.5366
+    }
+  },
+  "confusion_matrix": [
+    [
+      113,
+      17,
+      2,
+      2,
+      0
+    ],
+    [
+      10,
+      8,
+      2,
+      0,
+      0
+    ],
+    [
+      8,
+      33,
+      82,
+      13,
+      0
+    ],
+    [
+      0,
+      1,
+      35,
+      27,
+      11
+    ],
+    [
+      1,
+      0,
+      7,
+      19,
+      22
+    ]
+  ],
+  "latency_ms": {
+    "mean": 2402.52,
+    "median": 2214.0,
+    "min": 2011,
+    "max": 4115
+  },
+  "duplicate_sensitivity_analysis": {
+    "same_label_duplicate_groups": [
+      {
+        "sha256": "314e41f14e9d2966eff50a085d02c7acf2a1439702358b5849f3db4657f8381b",
+        "image_ids": [
+          "IDRiD_079",
+          "IDRiD_279"
+        ],
+        "grades": [
+          1,
+          1
+        ],
+        "kept": "IDRiD_079",
+        "excluded": [
+          "IDRiD_279"
+        ],
+        "predictions": [
+          {
+            "image_id": "IDRiD_079",
+            "ground_truth_grade": 1,
+            "regression_score": 1.204,
+            "predicted_grade": "Mild"
+          },
+          {
+            "image_id": "IDRiD_279",
+            "ground_truth_grade": 1,
+            "regression_score": 1.204,
+            "predicted_grade": "Mild"
+          }
+        ]
+      },
+      {
+        "sha256": "a05e538dcf8554a99cdbc72a2ae4dedc196d87c73d9278869e644b4163af8f4d",
+        "image_ids": [
+          "IDRiD_073",
+          "IDRiD_375"
+        ],
+        "grades": [
+          2,
+          2
+        ],
+        "kept": "IDRiD_073",
+        "excluded": [
+          "IDRiD_375"
+        ],
+        "predictions": [
+          {
+            "image_id": "IDRiD_073",
+            "ground_truth_grade": 2,
+            "regression_score": 1.5287,
+            "predicted_grade": "Moderate"
+          },
+          {
+            "image_id": "IDRiD_375",
+            "ground_truth_grade": 2,
+            "regression_score": 1.5287,
+            "predicted_grade": "Moderate"
+          }
+        ]
+      },
+      {
+        "sha256": "fe4f412a179adf78bd9a367d1702878d45302db3f7706c4bf7efc834a312e91c",
+        "image_ids": [
+          "IDRiD_045",
+          "IDRiD_333"
+        ],
+        "grades": [
+          2,
+          2
+        ],
+        "kept": "IDRiD_045",
+        "excluded": [
+          "IDRiD_333"
+        ],
+        "predictions": [
+          {
+            "image_id": "IDRiD_045",
+            "ground_truth_grade": 2,
+            "regression_score": 1.321,
+            "predicted_grade": "Mild"
+          },
+          {
+            "image_id": "IDRiD_333",
+            "ground_truth_grade": 2,
+            "regression_score": 1.321,
+            "predicted_grade": "Mild"
+          }
+        ]
+      }
+    ],
+    "conflicting_label_duplicate_groups": [
+      {
+        "sha256": "350754e96bf6b9540264c1b53088dc1f5826edb2a9d3d3221acf9ef5afd76a13",
+        "image_ids": [
+          "IDRiD_028",
+          "IDRiD_327"
+        ],
+        "grades": [
+          4,
+          3
+        ],
+        "kept": null,
+        "excluded": [
+          "IDRiD_028",
+          "IDRiD_327"
+        ],
+        "predictions": [
+          {
+            "image_id": "IDRiD_028",
+            "ground_truth_grade": 4,
+            "regression_score": 3.2696,
+            "predicted_grade": "Severe"
+          },
+          {
+            "image_id": "IDRiD_327",
+            "ground_truth_grade": 3,
+            "regression_score": 3.2696,
+            "predicted_grade": "Severe"
+          }
+        ]
+      },
+      {
+        "sha256": "7c8af82fac4906b51dbe2d827e050b8b29a18cac21f569d2ac16af1cd65c9baf",
+        "image_ids": [
+          "IDRiD_021",
+          "IDRiD_391"
+        ],
+        "grades": [
+          1,
+          2
+        ],
+        "kept": null,
+        "excluded": [
+          "IDRiD_021",
+          "IDRiD_391"
+        ],
+        "predictions": [
+          {
+            "image_id": "IDRiD_021",
+            "ground_truth_grade": 1,
+            "regression_score": 1.7198,
+            "predicted_grade": "Moderate"
+          },
+          {
+            "image_id": "IDRiD_391",
+            "ground_truth_grade": 2,
+            "regression_score": 1.7198,
+            "predicted_grade": "Moderate"
+          }
+        ]
+      }
+    ],
+    "total_excluded": 7
+  }
+}

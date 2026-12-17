@@ -1,0 +1,45 @@
+# v0 sandbox internal files
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+.npmrc
+.snowflake/
+.v0-trash/
+.vercel/
+next.user-config.*
+
+# Environment variables
+.env
+.env*.local
+backend/.env
+
+# Common ignores
+node_modules/
+.next/
+*.tsbuildinfo
+.DS_Store
+.vercel
+
+# Python & Backend
+backend/.venv/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+
+# Private storage, datasets & model checkpoints
+backend/data/
+*.db
+*.sqlite
+*.sqlite3
+backend/logs/
+backend/storage/uploads/*
+!backend/storage/uploads/.gitkeep
+backend/storage/gradcam/*
+!backend/storage/gradcam/.gitkeep
+backend/storage/reports/*
+!backend/storage/reports/.gitkeep
+backend/storage/eval_gradcam/
+backend/ml/checkpoints/*.pt
+backend/ml/checkpoints/*.pth
+backend/ml/checkpoints/*.ckpt
+backend/ml/checkpoints/*.onnx

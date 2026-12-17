@@ -1,0 +1,139 @@
+{
+  "cohort_size": 406,
+  "correct_count": 248,
+  "misclassified_count": 158,
+  "adjacent_1_grade_errors": 137,
+  "multi_grade_errors_ge_2": 21,
+  "error_categories": {
+    "Other incorrect": 46,
+    "Severe -> Moderate": 35,
+    "Moderate -> Mild": 32,
+    "Proliferative -> Severe": 18,
+    "No DR -> Mild": 17,
+    "Mild -> No DR": 10
+  },
+  "other_incorrect_breakdown": {
+    "None (0) -> Moderate (2)": 2,
+    "None (0) -> Severe (3)": 2,
+    "Mild (1) -> Moderate (2)": 1,
+    "Moderate (2) -> None (0)": 8,
+    "Moderate (2) -> Severe (3)": 13,
+    "Severe (3) -> Mild (1)": 1,
+    "Severe (3) -> Proliferative (4)": 11,
+    "Proliferative (4) -> None (0)": 1,
+    "Proliferative (4) -> Moderate (2)": 7
+  },
+  "score_distributions_by_gt": {
+    "0_None": {
+      "count": 134,
+      "mean": 0.2228,
+      "std": 0.545,
+      "min": -0.0051,
+      "q25": 0.0051,
+      "median": 0.0079,
+      "q75": 0.0745,
+      "max": 3.4315,
+      "mean_bias_score_minus_gt": 0.2228
+    },
+    "1_Mild": {
+      "count": 18,
+      "mean": 0.4454,
+      "std": 0.5369,
+      "min": -0.0002,
+      "q25": 0.0053,
+      "median": 0.1517,
+      "q75": 0.7304,
+      "max": 1.6541,
+      "mean_bias_score_minus_gt": -0.5546
+    },
+    "2_Moderate": {
+      "count": 133,
+      "mean": 1.7443,
+      "std": 0.6579,
+      "min": 0.0089,
+      "q25": 1.3905,
+      "median": 1.7905,
+      "q75": 2.2004,
+      "max": 3.2485,
+      "mean_bias_score_minus_gt": -0.2557
+    },
+    "3_Severe": {
+      "count": 73,
+      "mean": 2.6382,
+      "std": 0.6818,
+      "min": 1.4508,
+      "q25": 2.1428,
+      "median": 2.5161,
+      "q75": 3.0614,
+      "max": 4.3021,
+      "mean_bias_score_minus_gt": -0.3618
+    },
+    "4_Proliferative": {
+      "count": 48,
+      "mean": 3.2167,
+      "std": 0.886,
+      "min": 0.3487,
+      "q25": 2.744,
+      "median": 3.3257,
+      "q75": 3.9114,
+      "max": 4.5359,
+      "mean_bias_score_minus_gt": -0.7833
+    }
+  },
+  "quality_correlations": {
+    "blur_score": {
+      "correct_mean": 47.9512,
+      "incorrect_mean": 45.6145,
+      "spearman_r_vs_abs_err": -0.0438,
+      "spearman_p": 0.3788,
+      "mann_whitney_p": 0.3855
+    },
+    "brightness": {
+      "correct_mean": 65.5925,
+      "incorrect_mean": 68.1635,
+      "spearman_r_vs_abs_err": 0.0811,
+      "spearman_p": 0.1027,
+      "mann_whitney_p": 0.0684
+    },
+    "contrast": {
+      "correct_mean": 46.4683,
+      "incorrect_mean": 47.3492,
+      "spearman_r_vs_abs_err": 0.0412,
+      "spearman_p": 0.4079,
+      "mann_whitney_p": 0.3251
+    },
+    "quality_score": {
+      "correct_mean": 0.5173,
+      "incorrect_mean": 0.5191,
+      "spearman_r_vs_abs_err": 0.0086,
+      "spearman_p": 0.8629,
+      "mann_whitney_p": 0.7893
+    }
+  },
+  "adjacent_gradcam_samples": [
+    {
+      "category": "Moderate -> Mild",
+      "image_id": "IDRiD_037",
+      "ground_truth_grade": 2,
+      "predicted_grade": "Mild",
+      "regression_score": 0.9837,
+      "gradcam_storage_key": "gradcam/6ceb7b9b-a199-4feb-bcde-a8d5922d3c00.png"
+    },
+    {
+      "category": "Severe -> Moderate",
+      "image_id": "IDRiD_001",
+      "ground_truth_grade": 3,
+      "predicted_grade": "Moderate",
+      "regression_score": 2.2411,
+      "gradcam_storage_key": "gradcam/48ddee48-8564-42ab-992c-09bddb7d6c07.png"
+    },
+    {
+      "category": "No DR -> Mild",
+      "image_id": "IDRiD_148",
+      "ground_truth_grade": 0,
+      "predicted_grade": "Mild",
+      "regression_score": 1.4572,
+      "gradcam_storage_key": "gradcam/cccd7632-97ff-4192-9a82-cd0b13d6329e.png"
+    }
+  ]
+}

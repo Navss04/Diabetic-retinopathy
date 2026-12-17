@@ -1,0 +1,82 @@
+{
+  "experiment_name": "effnet_b3_aptos_independent_v1",
+  "status": "designed_not_trained",
+  "seed": 42,
+  "dataset": {
+    "source": "APTOS 2019 Blindness Detection",
+    "grouping": "group_id (structural perceptual hash)",
+    "train_manifest": "ml/manifests/effnet_b3_train.csv",
+    "val_manifest": "ml/manifests/effnet_b3_val.csv",
+    "locked_test_manifest": "ml/manifests/effnet_b3_test.csv",
+    "counts": {
+      "train": 2561,
+      "val": 551,
+      "test_locked": 550
+    }
+  },
+  "model": {
+    "architecture": "torchvision.models.efficientnet_b3",
+    "pretrained_backbone": "IMAGENET1K_V1",
+    "num_classes": 5,
+    "dropout": 0.3
+  },
+  "preprocessing": {
+    "target_size": 300,
+    "crop_tolerance": 7,
+    "apply_circle_crop": true,
+    "enhancement": "clahe",
+    "clahe_clip_limit": 2.0,
+    "clahe_tile_grid": 8,
+    "normalization": "imagenet_mean_std"
+  },
+  "training": {
+    "imbalance_mode": "class_weights",
+    "class_weights_normalized": {
+      "None": 0.2158,
+      "Mild": 1.0647,
+      "Moderate": 0.3899,
+      "Severe": 2.0191,
+      "Proliferative": 1.3104
+    },
+    "two_stage_fine_tuning": {
+      "stage_1_freeze_epochs": 3,
+      "stage_1_optimizer": "AdamW (head only)",
+      "stage_1_head_lr": 0.0003,
+      "stage_2_unfrozen_epochs": 12,
+      "stage_2_optimizer": "AdamW (differential LR)",
+      "stage_2_backbone_lr": 0.00005,
+      "stage_2_head_lr": 0.0003
+    },
+    "total_epochs": 15,
+    "weight_decay": 0.0001,
+    "scheduler": "CosineAnnealingLR",
+    "batch_size_gpu_8gb": 16,
+    "batch_size_gpu_6gb": 8,
+    "checkpoint_selection_metric": "val_qwk",
+    "early_stopping_patience_recommended": 5,
+    "cpu_smoke_profile": {
+      "epochs": 1,
+      "freeze_epochs": 0,
+      "batch_size": 4,
+      "purpose": "Wiring verification only on tiny subset"
+    }
+  },
+  "evaluation_protocol": {
+    "validation_only": [
+      "hyperparameter_selection",
+      "checkpoint_selection",
+      "post_hoc_temperature_scaling"
+    ],
+    "locked_test_one_time_metrics": [
+      "accuracy",
+      "macro_f1",
+      "per_class_precision_recall_f1",
+      "quadratic_weighted_kappa",
+      "confusion_matrix",
+      "roc_auc_ovr",
+      "referable_dr_sensitivity_specificity",
+      "ece_and_brier_calibration"
+    ],
+    "rule": "Never use effnet_b3_test.csv for training, early stopping, model selection, or calibration."
+  }
+}
